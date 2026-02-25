@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora web</title>
+</head>
+<body>
+
+<h2>Calculadora web inteligente</h2>
+
+<select onchange="cambioOpcion()" id="selecionaCalculo">
+    <option value="">-- Elige un cálculo --</option>
+    <option value="triangulo">Área de un triángulo</option>
+    <option value="esfera">Volumen de una esfera</option>
+    <option value="convertirDolar">Conversión de divisas</option>
+</select>
+
+<br><br>
+
+<div id="triangulo" style="display:none;">
+    Base: <input id="base"><br>
+    Altura: <input id="altura"><br>
+</div>
+
+<div id="esfera" style="display:none;">
+    Radio: <input id="radio"><br>
+</div>
+
+<div id="convertirDolar" style="display:none;">
+    Pesos: <input id="pesos"><br>
+    Tipo de cambio: <input id="tipoCambio"><br>
+</div>
+
+<br>
+<button onclick="calcular()">Calcular</button>
+
+<p id="resultado"></p>
+
+<!-- Conectar JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
